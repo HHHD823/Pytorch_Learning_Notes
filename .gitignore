@@ -1,0 +1,25 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.env/
+.venv/
+
+# IDE 配置
+.idea/
+.vscode/
+*.iml
+
+# 数据文件（太大不上传）
+*.pth
+*.ckpt
+*.h5
+*.zip
+*.tar.gz
+
+# 临时文件
+*.tmp
+*.log
